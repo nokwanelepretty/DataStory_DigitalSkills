@@ -2,17 +2,20 @@
 
 **Age and digital skills in the European Union**
 
-A data story by **Nokwanele Pretty Gwebu and Kay-Lee Dramat** for Visual Communication and Data Storytelling, Constructor University, Fall 2026.
+A data story by **Nokwanele Pretty Gwebu and Kay-Lee Dramat** for MDSSB-MET-03, Visual Communication and Data Storytelling, Constructor University, Fall 2026.
 
-We expected Estonia to stand out. Then we looked at different age groups. Estonia's digital-skills estimate exceeds Germany's among adults aged 25–34, but Germany's exceeds Estonia's among adults aged 65–74. The reversal appears in 2021, 2023 and 2025.
+Estonia's digital-skills estimate exceeds Germany's at ages 25–34. Germany's exceeds Estonia's at ages 65–74. The reversal appears in 2021, 2023 and 2025. In 2025, the Estonia-minus-Germany gap swings by about 37 percentage points between the two age groups.
 
 Our question is whose experience we describe when we call a country digitally advanced.
 
 ## Read or present the story
 
-- `index.qmd`: report, audience personas, methods, limitations and sources.
-- `presentation.qmd`: narrative presentation in Quarto Revealjs, with speaker notes.
-- `_quarto.yml`: project settings and navigation.
+- **Report:** `index.qmd`, with the findings, audience personas, methods, limitations and references.
+- **Presentation:** `presentation-revised.qmd`, the final 11-slide Revealjs deck with speaker notes.
+- **Original presentation:** `presentation.qmd`, retained for reference.
+- **Site configuration:** `_quarto.yml`, with the report and revised presentation in the main navigation.
+
+Website links after deployment: [Report](https://nokwanelepretty.github.io/DataStory_DigitalSkills/) · [Presentation](https://nokwanelepretty.github.io/DataStory_DigitalSkills/presentation-revised.html).
 
 The report addresses three fictional audience personas: an adult helping a parent remotely, an older adult who wants to learn without judgement, and a community librarian organising support. The personas guide communication choices; they are not research participants.
 
@@ -48,7 +51,7 @@ In the Terminal, render both deliverables:
 quarto render
 ```
 
-Open `_site/index.html` for the report and `_site/presentation.html` for the presentation. For a local browser preview:
+Open `_site/index.html` for the report and `_site/presentation-revised.html` for the revised presentation. For a local browser preview:
 
 ```sh
 quarto preview
@@ -65,12 +68,6 @@ The report calculates its displayed summary values from the saved CSV but embeds
 
 ## Storytelling approach
 
-The report leads with the main result, followed by evidence and background. The presentation builds from an everyday concern through our initial expectation, the reversal and wider comparisons, then ends with examples of support. The report documents this design with reference to [Brent Dykes's public explanation of the Data Storytelling Arc](https://www.effectivedatastorytelling.com/post/data-storytelling-demystifying-narrative-structure-in-data-stories).
+The report leads with the Estonia–Germany reversal, then expands to comparisons across the EU and examples of digital support. The presentation opens with the size of the reversal, checks whether it repeats across the three survey years, and broadens the view to the EU and Romania. The report documents the narrative design with reference to [Brent Dykes’s explanation of the Data Storytelling Arc](https://www.effectivedatastorytelling.com/post/data-storytelling-demystifying-narrative-structure-in-data-stories).
 
-The supplied course PDF contains only cover/front-matter pages. It does not support a claim that the assigned chapter or Figure 4.3 has been reviewed.
-
-## Status
-
-Working draft, not yet a final assessed submission. Remaining checks include Eurostat observation flags and comparability notes, original credits for supplied images, the full report editorial pass, final rendering and repository cleanup. Support programmes illustrate available assistance; their descriptions do not establish effects on national digital-skills estimates.
-
-Online publication has not been confirmed. The presentation still requires team rehearsal and delivery in class.
+The report documents checks on published Eurostat observation flags and cross-year comparability. The support programmes illustrate available assistance. Assessing their effects on national estimates would require separate evidence.

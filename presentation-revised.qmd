@@ -1,0 +1,333 @@
+---
+format:
+  revealjs:
+    theme: dark
+    title-slide: false
+    slide-number: c/t
+    center: true
+    width: 1280
+    height: 720
+    margin: 0.065
+    transition: none
+    navigation-mode: linear
+    controls: true
+    loop: false
+    resources:
+      - images/europe_digital_skills_lifted.png
+    include-in-header:
+      - text: |
+          <style>
+          .reveal { --paper:#f5eafa; --muted:#d0bbdc; --accent:#f4c38c; color:var(--paper); font:28px/1.35 Arial,sans-serif; }
+          .reveal .slide-background { background-color:#2D1638; }
+          .reveal .slides section { text-align:center; }
+          .reveal h2 { color:var(--paper); font:700 49px/1.12 Georgia,serif; text-transform:none; letter-spacing:0; max-width:1100px; margin:0 auto 18px; }
+          .reveal p { max-width:1010px; margin:12px auto; }
+          .reveal a { color:var(--accent); text-decoration:underline; }
+          .reveal .subtitle,.reveal .source { color:var(--muted); }
+          .reveal .subtitle { font-size:23px; }
+          .reveal .source { font-size:17px; margin:12px auto 0; }
+          .reveal .visual { width:min(100%,1080px); margin:16px auto 0; }
+          .reveal .visual svg { display:block; margin:0 auto; max-height:430px; }
+          .reveal .visual img { display:block; width:auto; height:475px; max-width:100%; margin:0 auto; object-fit:contain; }
+          .reveal .cover h2 { font-size:76px; }
+          .reveal .takeaway { color:var(--accent); font-size:29px; font-weight:bold; margin-top:16px; }
+          .reveal .cover-visual { max-width:900px; margin:26px auto 16px; }
+          .reveal .cover-visual svg { display:block; width:100%; margin:auto; }
+          .reveal .cards { display:flex; gap:20px; max-width:1080px; margin:30px auto 18px; align-items:stretch; }
+          .reveal .card { flex:1; padding:24px 20px; border:1px solid #9a78aa; border-radius:12px; background:#3a2247; }
+          .reveal .card h3 { font:700 26px/1.2 Arial,sans-serif; text-transform:none; color:var(--accent); margin:10px 0; }
+          .reveal .card p { font-size:22px; margin:10px auto 0; }
+          .reveal .flag { display:block; width:50px; height:32px; border:1px solid #bca7c5; margin:0 auto 16px; }
+          .reveal .flag-de { background:linear-gradient(#000 33.33%,#dd0000 33.33% 66.67%,#ffce00 66.67%); }
+          .reveal .flag-ee { background:linear-gradient(#0072ce 33.33%,#000 33.33% 66.67%,#fff 66.67%); }
+          .reveal .flag-ro { background:linear-gradient(90deg,#002b7f 33.33%,#fcd116 33.33% 66.67%,#ce1126 66.67%); }
+          .reveal .heatmap { width:min(100%,1040px); margin:24px auto; border-collapse:separate; border-spacing:6px; font-size:22px; }
+          .reveal .heatmap th,.reveal .heatmap td { text-align:center; border:0; padding:10px; }
+          .reveal .heatmap tbody th { text-align:left; }
+          .reveal .heatmap td { border-radius:4px; font-weight:bold; }
+          .reveal .slide-number { color:var(--paper); }
+          </style>
+---
+
+## Digital progress—for whom? {.cover}
+
+::: {.subtitle}
+Age and digital skills in the European Union
+:::
+
+```{=html}
+<div class="cover-visual">
+<svg viewBox="-25 0 950 182" role="img" aria-label="The Estonia-minus-Germany gap changes from plus 16.1 percentage points at ages 25–34 to minus 20.9 at ages 65–74." xmlns="http://www.w3.org/2000/svg">
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="24" fill="#d0bbdc" font-size="21">Estonia minus Germany · percentage points · 2025</text>
+    <line x1="120" y1="112" x2="780" y2="112" stroke="#9477a2" stroke-width="2"/>
+    <line x1="450" y1="100" x2="450" y2="124" stroke="#f5eafa" stroke-width="2"/>
+    <circle cx="174" cy="112" r="10" fill="#ffba9b"/>
+    <circle cx="663" cy="112" r="10" fill="#d7a8ff"/>
+    <text x="174" y="86" fill="#ffba9b" font-size="40" font-weight="bold">−20.9</text>
+    <text x="663" y="86" fill="#d7a8ff" font-size="40" font-weight="bold">+16.1</text>
+    <text x="174" y="153" fill="#f5eafa" font-size="23">Germany ahead · ages 65–74</text>
+    <text x="663" y="153" fill="#f5eafa" font-size="23">Estonia ahead · ages 25–34</text>
+    <text x="450" y="153" fill="#d0bbdc" font-size="20">0</text>
+  </g>
+</svg>
+</div>
+```
+
+::: {.takeaway}
+A 37-percentage-point swing between the two age groups
+:::
+
+::: {.source}
+Nokwanele Pretty Gwebu and Kay-Lee Dramat<br>
+MDSSB-MET-03 · Visual Communication and Data Storytelling<br>
+Data: Eurostat, 2025
+:::
+
+::: {.notes}
+Kay-Lee: If I asked which country is ahead on digital skills, Estonia or Germany, you might expect one answer. These dots show gaps between the countries, with zero meaning the estimates are equal. Among 25- to 34-year-olds, the gap points towards Estonia. Among 65- to 74-year-olds, it points towards Germany. The dots are 37 percentage points apart. Pretty will show the four estimates that produce that result.
+:::
+
+## Estonia leads at ages 25–34. Germany leads at ages 65–74.
+
+::: {.subtitle}
+Share with at least basic digital skills, 2025
+:::
+
+```{=html}
+<div class="visual">
+<svg viewBox="-45 0 1090 245" style="width:100%;height:auto" role="img"
+     aria-label="Among adults aged 25 to 34, Estonia led Germany 86.0 to 69.8 percent. Among adults aged 65 to 74, Germany led Estonia 41.2 to 20.3 percent."
+     xmlns="http://www.w3.org/2000/svg">
+  <g font-family="Arial, sans-serif" fill="#f5eafa">
+    <text x="0" y="34" font-size="32" font-weight="bold">Ages 25–34</text>
+    <text x="580" y="34" font-size="32" font-weight="bold">Ages 65–74</text>
+
+    <g font-size="24">
+      <text x="0" y="103">Estonia</text>
+      <text x="0" y="171">Germany</text>
+      <text x="580" y="103">Estonia</text>
+      <text x="580" y="171">Germany</text>
+    </g>
+
+    <rect x="115" y="74" width="257.91" height="40" rx="3" fill="#d7a8ff"/>
+    <rect x="115" y="142" width="209.49" height="40" rx="3" fill="#ffba9b"/>
+    <rect x="695" y="74" width="60.81" height="40" rx="3" fill="#d7a8ff"/>
+    <rect x="695" y="142" width="123.48" height="40" rx="3" fill="#ffba9b"/>
+
+    <g font-size="25" font-weight="bold">
+      <text x="385" y="103" fill="#d7a8ff">86.0%</text>
+      <text x="337" y="171" fill="#ffba9b">69.8%</text>
+      <text x="768" y="103" fill="#d7a8ff">20.3%</text>
+      <text x="831" y="171" fill="#ffba9b">41.2%</text>
+    </g>
+
+    <path d="M115 205 H415 M695 205 H995" stroke="#d0bbdc" stroke-width="2"/>
+    <g font-size="18" text-anchor="middle" fill="#d0bbdc">
+      <text x="115" y="231">0%</text>
+      <text x="265" y="231">50%</text>
+      <text x="415" y="231">100%</text>
+      <text x="695" y="231">0%</text>
+      <text x="845" y="231">50%</text>
+      <text x="995" y="231">100%</text>
+    </g>
+
+  </g>
+</svg>
+</div>
+```
+
+::: {.source}
+Eurostat · isoc_sk_dskl_i21 · Gaps calculated from unrounded estimates.
+:::
+
+::: {.takeaway}
+Estonia leads by 16.1 points among younger adults. Germany leads by 20.9 among older adults.
+:::
+
+::: {.notes}
+Pretty: Each bar is the share who meet Eurostat’s threshold for at least basic digital skills. On the left, Estonia is at 86.0% and Germany at 69.8%. On the right, Germany is at 41.2% and Estonia at 20.3%. The chart uses the same scale on both sides. The younger-group gap is 16.1 percentage points in Estonia’s favour, and the older-group gap is 20.9 points in Germany’s favour. Did this only happen in 2025?
+:::
+
+## The reversal appears in all three survey years
+
+::: {.subtitle}
+<span style="color:#d7a8ff">Estonia</span> · <span style="color:#ffba9b">Germany</span> · Share with at least basic digital skills
+:::
+
+```{=html}
+<div class="visual">
+<svg viewBox="0 0 1120 460" role="img" aria-label="Estonia leads Germany among ages 25–34 in 2021, 2023 and 2025. Germany leads Estonia among ages 65–74 in each year." xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><text x="65" y="28" fill="#f5eafa" font-size="30" font-family="Arial,sans-serif" text-anchor="start">Ages 25–34</text><line x1="65" y1="375.0" x2="495" y2="375.0" stroke="#725781" stroke-width="1"/><text x="56" y="381.0" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">0%</text><line x1="65" y1="308.75" x2="495" y2="308.75" stroke="#725781" stroke-width="1"/><text x="56" y="314.75" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">25%</text><line x1="65" y1="242.5" x2="495" y2="242.5" stroke="#725781" stroke-width="1"/><text x="56" y="248.5" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">50%</text><line x1="65" y1="176.25" x2="495" y2="176.25" stroke="#725781" stroke-width="1"/><text x="56" y="182.25" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">75%</text><line x1="65" y1="110.0" x2="495" y2="110.0" stroke="#725781" stroke-width="1"/><text x="56" y="116.0" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">100%</text><circle cx="95" cy="168.459" r="6" fill="#d7a8ff"/><text x="95" y="153.459" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">77.9%</text><circle cx="275" cy="150.651" r="6" fill="#d7a8ff"/><text x="275" y="135.651" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">84.7%</text><circle cx="455" cy="147.17950000000002" r="6" fill="#d7a8ff"/><text x="455" y="132.17950000000002" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">86.0%</text><polyline points="95,168.459 275,150.651 455,147.17950000000002" fill="none" stroke="#d7a8ff" stroke-width="4"/><circle cx="95" cy="219.127" r="6" fill="#ffba9b"/><text x="95" y="204.127" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">58.8%</text><circle cx="275" cy="206.036" r="6" fill="#ffba9b"/><text x="275" y="191.036" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">63.8%</text><circle cx="455" cy="189.9505" r="6" fill="#ffba9b"/><text x="455" y="174.9505" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">69.8%</text><polyline points="95,219.127 275,206.036 455,189.9505" fill="none" stroke="#ffba9b" stroke-width="4"/><text x="95" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2021</text><text x="275" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2023</text><text x="455" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2025</text><text x="635" y="28" fill="#f5eafa" font-size="30" font-family="Arial,sans-serif" text-anchor="start">Ages 65–74</text><line x1="635" y1="375.0" x2="1065" y2="375.0" stroke="#725781" stroke-width="1"/><text x="626" y="381.0" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">0%</text><line x1="635" y1="308.75" x2="1065" y2="308.75" stroke="#725781" stroke-width="1"/><text x="626" y="314.75" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">25%</text><line x1="635" y1="242.5" x2="1065" y2="242.5" stroke="#725781" stroke-width="1"/><text x="626" y="248.5" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">50%</text><line x1="635" y1="176.25" x2="1065" y2="176.25" stroke="#725781" stroke-width="1"/><text x="626" y="182.25" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">75%</text><line x1="635" y1="110.0" x2="1065" y2="110.0" stroke="#725781" stroke-width="1"/><text x="626" y="116.0" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">100%</text><circle cx="665" cy="324.9415" r="6" fill="#d7a8ff"/><text x="665" y="309.9415" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">18.9%</text><circle cx="845" cy="314.92449999999997" r="6" fill="#d7a8ff"/><text x="845" y="299.92449999999997" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">22.7%</text><circle cx="1025" cy="321.2845" r="6" fill="#d7a8ff"/><text x="1025" y="306.2845" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">20.3%</text><polyline points="665,324.9415 845,314.92449999999997 1025,321.2845" fill="none" stroke="#d7a8ff" stroke-width="4"/><circle cx="665" cy="301.012" r="6" fill="#ffba9b"/><text x="665" y="286.012" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">27.9%</text><circle cx="845" cy="288.663" r="6" fill="#ffba9b"/><text x="845" y="273.663" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">32.6%</text><circle cx="1025" cy="265.92600000000004" r="6" fill="#ffba9b"/><text x="1025" y="250.92600000000004" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">41.2%</text><polyline points="665,301.012 845,288.663 1025,265.92600000000004" fill="none" stroke="#ffba9b" stroke-width="4"/><text x="665" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2021</text><text x="845" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2023</text><text x="1025" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2025</text></svg>
+</div>
+```
+
+::: {.source}
+Eurostat · isoc_sk_dskl_i21 · I_DSK2_BAB · percentage of individuals
+:::
+
+::: {.notes}
+Kay-Lee: Follow the ordering within each panel. Estonia stays ahead in the younger group, and Germany stays ahead in the older group. That holds in all three survey years. The size of Germany’s lead among older adults changes more noticeably: around 9 points in 2021, around 10 in 2023, and around 21 in 2025. The repeated reversal makes 2025 less of an isolated result, even though its size is different. These are separate survey snapshots. The lines show estimates for an age group in each survey year.
+:::
+
+## Ages 25–34 lead ages 65–74 in every EU country
+
+::: {.subtitle}
+<span style="color:#f4c38c">Ages 25–34</span> · <span style="color:#a9d8e9">Ages 65–74</span> · 2025
+:::
+
+```{=html}
+<div class="visual">
+<svg viewBox="0 0 1120 465" role="img" aria-label="Paired estimates by country. In each EU member state, ages 25–34 have a higher estimate than ages 65–74." xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><text x="0" y="27" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Ireland</text><line x1="369.779" y1="22" x2="411.59" y2="22" stroke="#9579a3" stroke-width="2"/><circle cx="369.779" cy="22" r="4.7" fill="#a9d8e9"/><circle cx="411.59" cy="22" r="4.7" fill="#f4c38c"/><text x="0" y="55" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Netherlands</text><line x1="366.116" y1="50" x2="435.746" y2="50" stroke="#9579a3" stroke-width="2"/><circle cx="366.116" cy="50" r="4.7" fill="#a9d8e9"/><circle cx="435.746" cy="50" r="4.7" fill="#f4c38c"/><text x="0" y="83" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Denmark</text><line x1="343.874" y1="78" x2="436.274" y2="78" stroke="#9579a3" stroke-width="2"/><circle cx="343.874" cy="78" r="4.7" fill="#a9d8e9"/><circle cx="436.274" cy="78" r="4.7" fill="#f4c38c"/><text x="0" y="111" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Finland</text><line x1="314.966" y1="106" x2="441.554" y2="106" stroke="#9579a3" stroke-width="2"/><circle cx="314.966" cy="106" r="4.7" fill="#a9d8e9"/><circle cx="441.554" cy="106" r="4.7" fill="#f4c38c"/><text x="0" y="139" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Austria</text><line x1="294.902" y1="134" x2="391.13" y2="134" stroke="#9579a3" stroke-width="2"/><circle cx="294.902" cy="134" r="4.7" fill="#a9d8e9"/><circle cx="391.13" cy="134" r="4.7" fill="#f4c38c"/><text x="0" y="167" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Luxembourg</text><line x1="282.395" y1="162" x2="373.80499999999995" y2="162" stroke="#9579a3" stroke-width="2"/><circle cx="282.395" cy="162" r="4.7" fill="#a9d8e9"/><circle cx="373.80499999999995" cy="162" r="4.7" fill="#f4c38c"/><text x="0" y="195" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Sweden</text><line x1="282.23" y1="190" x2="410.501" y2="190" stroke="#9579a3" stroke-width="2"/><circle cx="282.23" cy="190" r="4.7" fill="#a9d8e9"/><circle cx="410.501" cy="190" r="4.7" fill="#f4c38c"/><text x="0" y="223" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">France</text><line x1="278.204" y1="218" x2="395.91499999999996" y2="218" stroke="#9579a3" stroke-width="2"/><circle cx="278.204" cy="218" r="4.7" fill="#a9d8e9"/><circle cx="395.91499999999996" cy="218" r="4.7" fill="#f4c38c"/><text x="0" y="251" fill="#f5eafa" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Germany</text><line x1="275.828" y1="246" x2="370.43899999999996" y2="246" stroke="#9579a3" stroke-width="2"/><circle cx="275.828" cy="246" r="4.7" fill="#a9d8e9"/><circle cx="370.43899999999996" cy="246" r="4.7" fill="#f4c38c"/><text x="0" y="279" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Belgium</text><line x1="270.317" y1="274" x2="392.186" y2="274" stroke="#9579a3" stroke-width="2"/><circle cx="270.317" cy="274" r="4.7" fill="#a9d8e9"/><circle cx="392.186" cy="274" r="4.7" fill="#f4c38c"/><text x="0" y="307" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Spain</text><line x1="253.091" y1="302" x2="406.409" y2="302" stroke="#9579a3" stroke-width="2"/><circle cx="253.091" cy="302" r="4.7" fill="#a9d8e9"/><circle cx="406.409" cy="302" r="4.7" fill="#f4c38c"/><text x="0" y="335" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Italy</text><line x1="230.321" y1="330" x2="367.9309999999999" y2="330" stroke="#9579a3" stroke-width="2"/><circle cx="230.321" cy="330" r="4.7" fill="#a9d8e9"/><circle cx="367.9309999999999" cy="330" r="4.7" fill="#f4c38c"/><text x="0" y="363" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Czechia</text><line x1="224.14999999999998" y1="358" x2="430.86199999999997" y2="358" stroke="#9579a3" stroke-width="2"/><circle cx="224.14999999999998" cy="358" r="4.7" fill="#a9d8e9"/><circle cx="430.86199999999997" cy="358" r="4.7" fill="#f4c38c"/><text x="0" y="391" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Hungary</text><line x1="221.279" y1="386" x2="369.44899999999996" y2="386" stroke="#9579a3" stroke-width="2"/><circle cx="221.279" cy="386" r="4.7" fill="#a9d8e9"/><circle cx="369.44899999999996" cy="386" r="4.7" fill="#f4c38c"/><text x="140.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">0%</text><text x="305.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">50%</text><text x="470.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">100%</text><text x="570" y="27" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Malta</text><line x1="785.8340000000001" y1="22" x2="985.979" y2="22" stroke="#9579a3" stroke-width="2"/><circle cx="785.8340000000001" cy="22" r="4.7" fill="#a9d8e9"/><circle cx="985.979" cy="22" r="4.7" fill="#f4c38c"/><text x="570" y="55" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Slovakia</text><line x1="783.359" y1="50" x2="930.4399999999999" y2="50" stroke="#9579a3" stroke-width="2"/><circle cx="783.359" cy="50" r="4.7" fill="#a9d8e9"/><circle cx="930.4399999999999" cy="50" r="4.7" fill="#f4c38c"/><text x="570" y="83" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Cyprus</text><line x1="781.478" y1="78" x2="952.781" y2="78" stroke="#9579a3" stroke-width="2"/><circle cx="781.478" cy="78" r="4.7" fill="#a9d8e9"/><circle cx="952.781" cy="78" r="4.7" fill="#f4c38c"/><text x="570" y="111" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Croatia</text><line x1="779.531" y1="106" x2="992.249" y2="106" stroke="#9579a3" stroke-width="2"/><circle cx="779.531" cy="106" r="4.7" fill="#a9d8e9"/><circle cx="992.249" cy="106" r="4.7" fill="#f4c38c"/><text x="570" y="139" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Portugal</text><line x1="778.145" y1="134" x2="973.01" y2="134" stroke="#9579a3" stroke-width="2"/><circle cx="778.145" cy="134" r="4.7" fill="#a9d8e9"/><circle cx="973.01" cy="134" r="4.7" fill="#f4c38c"/><text x="570" y="167" fill="#f5eafa" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Estonia</text><line x1="776.891" y1="162" x2="993.701" y2="162" stroke="#9579a3" stroke-width="2"/><circle cx="776.891" cy="162" r="4.7" fill="#a9d8e9"/><circle cx="993.701" cy="162" r="4.7" fill="#f4c38c"/><text x="570" y="195" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Latvia</text><line x1="773.129" y1="190" x2="938.096" y2="190" stroke="#9579a3" stroke-width="2"/><circle cx="773.129" cy="190" r="4.7" fill="#a9d8e9"/><circle cx="938.096" cy="190" r="4.7" fill="#f4c38c"/><text x="570" y="223" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Slovenia</text><line x1="769.103" y1="218" x2="912.257" y2="218" stroke="#9579a3" stroke-width="2"/><circle cx="769.103" cy="218" r="4.7" fill="#a9d8e9"/><circle cx="912.257" cy="218" r="4.7" fill="#f4c38c"/><text x="570" y="251" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Lithuania</text><line x1="758.477" y1="246" x2="972.284" y2="246" stroke="#9579a3" stroke-width="2"/><circle cx="758.477" cy="246" r="4.7" fill="#a9d8e9"/><circle cx="972.284" cy="246" r="4.7" fill="#f4c38c"/><text x="570" y="279" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Greece</text><line x1="755.408" y1="274" x2="949.052" y2="274" stroke="#9579a3" stroke-width="2"/><circle cx="755.408" cy="274" r="4.7" fill="#a9d8e9"/><circle cx="949.052" cy="274" r="4.7" fill="#f4c38c"/><text x="570" y="307" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Poland</text><line x1="750.689" y1="302" x2="959.909" y2="302" stroke="#9579a3" stroke-width="2"/><circle cx="750.689" cy="302" r="4.7" fill="#a9d8e9"/><circle cx="959.909" cy="302" r="4.7" fill="#f4c38c"/><text x="570" y="335" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Bulgaria</text><line x1="741.185" y1="330" x2="896.813" y2="330" stroke="#9579a3" stroke-width="2"/><circle cx="741.185" cy="330" r="4.7" fill="#a9d8e9"/><circle cx="896.813" cy="330" r="4.7" fill="#f4c38c"/><text x="570" y="363" fill="#f5eafa" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Romania</text><line x1="733.958" y1="358" x2="868.202" y2="358" stroke="#9579a3" stroke-width="2"/><circle cx="733.958" cy="358" r="4.7" fill="#a9d8e9"/><circle cx="868.202" cy="358" r="4.7" fill="#f4c38c"/><text x="710.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">0%</text><text x="875.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">50%</text><text x="1040.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">100%</text></svg>
+</div>
+```
+
+::: {.source}
+Eurostat · isoc_sk_dskl_i21 · I_DSK2_BAB · percentage of individuals
+:::
+
+::: {.notes}
+Kay-Lee: Now each row is one EU country. The distance between the dots is the gap between ages 25–34 and 65–74. The younger group has the higher estimate in every row, but look at Ireland and Estonia. Ireland’s gap is about 13 points and Estonia’s is about 66 points. The ordering is shared across the EU, but the size varies considerably. So if we want to know where the age gap is widest, we need to look at the distance, as well as which dot sits farther right.
+:::
+
+## Digital skills across six age groups and 27 countries
+
+```{=html}
+<div class="visual">
+<img src="images/europe_digital_skills_lifted.png" alt="Circular visual of 27 EU countries, each with six age bands in 2025">
+</div>
+```
+
+::: {.source}
+27 EU countries · Six age groups · 2025<br>Read from youngest on the inside to oldest on the outside. Colour shows the share with at least basic digital skills.
+:::
+
+::: {.notes}
+Kay-Lee: Pick a country and read its bands from the inside out. The centre starts with ages 16–24 and the outer band shows ages 65–74. Colour is the share reaching the skills threshold, and the area of each segment does not represent how many people live there. The circular view shows the age groups the previous chart skips. To see the oldest group more precisely, Pretty will take that outer age band and put selected countries on a common scale.
+:::
+
+## At ages 65–74, the EU range runs from 7.3% to 69.6%
+
+::: {.subtitle}
+62.4 percentage points separate Romania and Ireland in 2025
+:::
+
+```{=html}
+<div class="visual">
+<svg viewBox="-65 0 1120 360" role="img" aria-label="Ireland 69.6 percent, Germany 41.2, Estonia 20.3, Romania 7.3." xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><text x="0" y="65" fill="#f5eafa" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Ireland</text><rect x="190" y="35" width="696.3" height="44" fill="#f4c38c"/><text x="901.3" y="68" fill="#f4c38c" font-size="30" font-family="Arial,sans-serif" text-anchor="start">69.6%</text><text x="0" y="150" fill="#f5eafa" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Germany</text><rect x="190" y="120" width="411.59999999999997" height="44" fill="#f4c38c"/><text x="616.5999999999999" y="153" fill="#f4c38c" font-size="30" font-family="Arial,sans-serif" text-anchor="start">41.2%</text><text x="0" y="235" fill="#f5eafa" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Estonia</text><rect x="190" y="205" width="202.7" height="44" fill="#f4c38c"/><text x="407.7" y="238" fill="#f4c38c" font-size="30" font-family="Arial,sans-serif" text-anchor="start">20.3%</text><text x="0" y="320" fill="#f5eafa" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Romania</text><rect x="190" y="290" width="72.6" height="44" fill="#f4c38c"/><text x="277.6" y="323" fill="#f4c38c" font-size="30" font-family="Arial,sans-serif" text-anchor="start">7.3%</text></svg>
+</div>
+```
+
+::: {.source}
+Eurostat · isoc_sk_dskl_i21 · Range calculated before rounding.
+:::
+
+::: {.notes}
+Pretty: Here the age group stays fixed at 65–74. Ireland is at 69.6% and Romania at 7.3%, with Germany and Estonia in between. The EU-wide range is 62.4 points when we calculate it from unrounded estimates. This is a different comparison from the last chart: it shows variation between countries among people of the same age. That gives us a reason to look more closely at Romania’s full age profile.
+:::
+
+## Romania is below the EU benchmark in every age group
+
+::: {.subtitle}
+Share with at least basic digital skills, 2025
+:::
+
+```{=html}
+<table class="heatmap" aria-label="Digital skills percentages by age group, 2025">
+<thead><tr><th scope="col">Country or EU aggregate</th><th scope="col">16–24</th><th scope="col">25–34</th><th scope="col">35–44</th><th scope="col">45–54</th><th scope="col">55–64</th><th scope="col">65–74</th></tr></thead>
+<tbody>
+<tr><th scope="row">Estonia</th><td style="background:rgb(195, 153, 221);color:#2D1638">80.9%</td><td style="background:rgb(203, 160, 230);color:#2D1638">86.0%</td><td style="background:rgb(186, 145, 212);color:#2D1638">75.6%</td><td style="background:rgb(167, 128, 191);color:#2D1638">64.1%</td><td style="background:rgb(137, 101, 160);color:#fff4ff">46.6%</td><td style="background:rgb(93, 62, 113);color:#fff4ff">20.3%</td></tr>
+<tr><th scope="row">Germany</th><td style="background:rgb(164, 125, 188);color:#2D1638">62.3%</td><td style="background:rgb(176, 136, 201);color:#2D1638">69.8%</td><td style="background:rgb(174, 134, 199);color:#2D1638">68.3%</td><td style="background:rgb(162, 123, 186);color:#2D1638">61.0%</td><td style="background:rgb(151, 113, 174);color:#fff4ff">54.6%</td><td style="background:rgb(128, 93, 150);color:#fff4ff">41.2%</td></tr>
+<tr><th scope="row">Romania</th><td style="background:rgb(149, 111, 172);color:#fff4ff">53.3%</td><td style="background:rgb(140, 103, 162);color:#fff4ff">47.9%</td><td style="background:rgb(127, 92, 149);color:#fff4ff">40.4%</td><td style="background:rgb(111, 78, 132);color:#fff4ff">30.8%</td><td style="background:rgb(89, 59, 109);color:#fff4ff">18.0%</td><td style="background:rgb(71, 43, 90);color:#fff4ff">7.3%</td></tr>
+<tr><th scope="row">EU-27</th><td style="background:rgb(184, 143, 210);color:#2D1638">74.6%</td><td style="background:rgb(184, 143, 210);color:#2D1638">74.5%</td><td style="background:rgb(177, 137, 202);color:#2D1638">70.1%</td><td style="background:rgb(164, 125, 188);color:#2D1638">62.3%</td><td style="background:rgb(144, 107, 167);color:#fff4ff">50.5%</td><td style="background:rgb(114, 81, 136);color:#fff4ff">33.0%</td></tr>
+</tbody>
+</table>
+```
+
+::: {.source}
+Eurostat · isoc_sk_dskl_i21 · Lighter cells indicate higher shares.
+:::
+
+::: {.notes}
+Pretty: Read Romania’s row against the EU-27 row. Romania falls below the aggregate in all six age groups. In the oldest group shown, the two estimates are 7.3% and 33.0%, around 26 points apart. This gives the low result on the previous slide more context. The same direction appears across the entire age profile. The EU figure here is Eurostat’s published aggregate.
+:::
+
+## Where older adults can practise digital skills
+
+::: {.subtitle}
+One example from each country highlighted in the analysis
+:::
+
+```{=html}
+<div class="cards">
+  <div class="card">
+    <span class="flag flag-de" aria-hidden="true"></span>
+    <h3>Germany</h3>
+    <p>Free online banking course in Oschatz, offered by Sparkasse Leipzig and VHS Nordsachsen.</p>
+  </div>
+  <div class="card">
+    <span class="flag flag-ee" aria-hidden="true"></span>
+    <h3>Estonia</h3>
+    <p>Tallinn Libraries offers older adults individual and group digital guidance.</p>
+  </div>
+  <div class="card">
+    <span class="flag flag-ro" aria-hidden="true"></span>
+    <h3>Romania</h3>
+    <p>Hi Digital offers adults aged 65+ workshops on smartphones, online payments and safety.</p>
+  </div>
+</div>
+```
+
+::: {.source}
+[Sparkasse Leipzig](https://www.sparkasse-leipzig.de/de/home/ihre-sparkasse/pressecenter/details.html?news=v1m8271) · [Tallinn Libraries](https://tallinnaraamatukogud.ee/onnelik-ja-nutikas-seenior/) · [Vodafone Foundation Romania](https://fundatia-vodafone.ro/proiecte/hi-digital/)
+:::
+
+::: {.notes}
+Kay-Lee: A national share can tell us where to ask about support. It takes local examples to see what support might look like. In Oschatz, a free course covered online banking. Tallinn Libraries offers guidance on everyday digital tasks, and Romania’s Hi Digital programme gives adults aged 65 and over a place to practise smartphone and online tasks. The examples span different settings: a course, a library and a foundation programme. They show three ways help can be organised. To learn who actually benefits, we would need evidence on who attends, what they learn and whether they can use it later.
+:::
+
+## National averages can hide who needs support
+
+::: {.takeaway}
+Show the age breakdown alongside the national estimate.
+:::
+
+The Estonia–Germany ordering changes between age groups and repeats across three survey years.
+
+The wide range across countries at ages 65–74 shows why local context matters when planning support.
+
+::: {.notes}
+Pretty: If you compare countries on digital skills, show the age breakdown next to the national figure. We saw why when the same two countries changed places depending on the age group. Kay-Lee: If we’re planning support, that breakdown tells us where to ask better questions. Local evidence can tell us which tasks people struggle with and where they would feel comfortable practising.
+:::
+
+## How the comparison was built
+
+```{=html}
+<div class="cards">
+  <div class="card"><h3>Measure</h3><p>Share with at least basic overall digital skills, based on reported activities.</p></div>
+  <div class="card"><h3>Coverage</h3><p>27 EU countries and the EU-27 aggregate. Six age bands from 16 to 74. Survey years 2021, 2023 and 2025.</p></div>
+  <div class="card"><h3>Calculation</h3><p>Subtract country shares within the same year and age band. Report differences in percentage points.</p></div>
+</div>
+```
+
+::: {.source}
+[Eurostat dataset](https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table?lang=en) · isoc_sk_dskl_i21 · I_DSK2_BAB · PC_IND · [Accompanying report](index.qmd)
+:::
+
+::: {.notes}
+Pretty: Eurostat uses reported digital activities to estimate the share that meets the threshold for at least basic overall digital skills. Our extract covers six age groups, all 27 member states and the EU aggregate. For a country comparison, we hold the year and age group fixed and subtract the two percentages before rounding. That’s why subtracting two printed chart labels can give you a slightly different result.
+:::
+
+## What the estimates can tell us
+
+```{=html}
+<div class="cards">
+  <div class="card"><h3>Measurement</h3><p>The indicator is derived from reported digital activities. A practical skills test would measure performance directly.</p></div>
+  <div class="card"><h3>Population</h3><p>The comparison covers ages 16–74. Findings about ages 65–74 have that age band as their denominator.</p></div>
+  <div class="card"><h3>Interpretation</h3><p>Each year is a survey snapshot. The gaps are descriptive. Significance and causes require further analysis.</p></div>
+</div>
+```
+
+::: {.notes}
+Kay-Lee: I’d keep three limits in mind. First, the indicator comes from reported digital activities. Second, the oldest age band we can describe here is 65–74. Third, these comparisons describe group-level estimates in separate surveys. We cannot use them to follow individuals as they age, and we did not test significance or causal explanations. The conclusion we can defend is specific: the ordering reverses across the two age groups and appears in each of the three years shown.
+:::
+

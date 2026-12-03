@@ -3,6 +3,7 @@ project:
   render:
     - index.qmd
     - presentation.qmd
+    - presentation-revised.qmd
 
 website:
   title: "Digital progress—for whom?"
@@ -11,7 +12,7 @@ website:
       - text: "Our story"
         href: index.qmd
       - text: "Presentation"
-        href: presentation.qmd
+        href: presentation-revised.qmd
 
 format:
   html:
