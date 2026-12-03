@@ -40,11 +40,9 @@ stopifnot(nrow(pairs) == 27, !anyNA(pairs))
 
 Estonia leads Germany in digital skills among adults aged 25–34. Among those aged 65–74, Germany comes out ahead. **The comparison reverses in all three years we examined: 2021, 2023 and 2025.**
 
-We went into this expecting Estonia to be one of the clear standouts. After reading about its digital reputation, we thought we had a fairly good idea of what we would find. Apparently, the data had other plans.
-
 In 2025, `r pct(value("EE", "Y25_34", 2025))` of adults aged 25–34 in Estonia met Eurostat's threshold for basic or above-basic overall digital skills, compared with `r pct(value("DE", "Y25_34", 2025))` in Germany. Among adults aged 65–74, Germany's estimate was `r pct(value("DE", "Y65_74", 2025))` and Estonia's was `r pct(value("EE", "Y65_74", 2025))`.
 
-Same countries, same year. Looking at a different age group changed the answer. It made us question what we mean when we call a country “digitally advanced”. **Whose experience are we talking about?**
+Estonia led by `r pp(value("EE", "Y25_34", 2025) - value("DE", "Y25_34", 2025))` percentage points among adults aged 25–34. Germany led by `r pp(value("DE", "Y65_74", 2025) - value("EE", "Y65_74", 2025))` points among adults aged 65–74. That is a **`r sprintf("%.0f", (value("EE", "Y25_34", 2025) - value("DE", "Y25_34", 2025)) - (value("EE", "Y65_74", 2025) - value("DE", "Y65_74", 2025)))`-percentage-point swing** in the Estonia-minus-Germany gap, calculated from unrounded estimates. A single national ranking can hide that reversal.
 
 ![Estonia's estimate exceeds Germany's at ages 25–34, while Germany's exceeds Estonia's at ages 65–74, in 2021, 2023 and 2025.](images/digital_skills_reversal_years.png){#fig-reversal width=100% fig-alt="Two panels compare Germany and Estonia over three survey years. Estonia leads for ages 25–34 in every year; Germany leads for ages 65–74."}
 
@@ -56,7 +54,7 @@ Those differences describe the published estimates. We have not tested whether t
 
 Eurostat builds this measure from activities people report doing across five areas, including communication, safety and problem solving. To meet the overall threshold, someone needs at least basic skills in every area. It is a proxy for skills, rather than a practical test. Falling below the threshold does **not** mean a person has no digital skills. The definition follows Eurostat (n.d.-b).
 
-## We widened the view to Europe
+## Adults aged 25–34 have higher estimates in all 27 EU countries
 
 Was there something unusual about our chosen countries? In 2025, the estimate for ages 65–74 was below that for ages 25–34 in `r sum(pairs$values_older < pairs$values_younger)` out of the 27 EU countries.
 
@@ -154,15 +152,15 @@ Our finding remains descriptive: the ordering of the Germany and Estonia estimat
 
 The saved data are in `data/digital_skills_age_eu.csv`. The scripts [digital_skills_visuals.R](digital_skills_visuals.R) and [digital_skills_eu_comparison.R](digital_skills_eu_comparison.R) generate the figures and supporting comparison files. Run both scripts from the project folder before running `quarto render`. The report calculates its quoted figures from the same saved CSV.
 
-## What changed our minds
+## What national rankings can hide
 
 We started by asking which countries lead. We ended up asking who shares in that lead.
 
-The Germany–Estonia comparison changed when we changed the age group, and that reversal appeared in all three years. Across the EU, older adults' estimates were lower than younger adults', but results among older adults also differed widely between countries.
+The Germany–Estonia comparison changed when we changed the age group, and that reversal appeared in all three years. In every EU country in 2025, the estimate for adults aged 65–74 was lower than the estimate for adults aged 25–34. Estimates for the older age group also varied widely between countries.
 
 A country's digital reputation leaves a lot unsaid. For the person trying to manage an everyday task, what matters is whether they can do it, whether someone will explain it when they get stuck, and whether that help is available when they need it.
 
-[View our presentation](presentation.qmd).
+[View the final presentation](presentation-revised.qmd).
 
 ## References {.unnumbered}
 

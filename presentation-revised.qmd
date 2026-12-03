@@ -57,7 +57,7 @@ Age and digital skills in the European Union
 
 ```{=html}
 <div class="cover-visual">
-<svg viewBox="0 0 900 182" role="img" aria-label="The Estonia-minus-Germany gap changes from plus 16.1 percentage points at ages 25–34 to minus 20.9 at ages 65–74." xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="-25 0 950 182" role="img" aria-label="The Estonia-minus-Germany gap changes from plus 16.1 percentage points at ages 25–34 to minus 20.9 at ages 65–74." xmlns="http://www.w3.org/2000/svg">
   <g font-family="Arial, sans-serif" text-anchor="middle">
     <text x="450" y="24" fill="#d0bbdc" font-size="21">Estonia minus Germany · percentage points · 2025</text>
     <line x1="120" y1="112" x2="780" y2="112" stroke="#9477a2" stroke-width="2"/>
@@ -66,8 +66,8 @@ Age and digital skills in the European Union
     <circle cx="663" cy="112" r="10" fill="#d7a8ff"/>
     <text x="174" y="86" fill="#ffba9b" font-size="40" font-weight="bold">−20.9</text>
     <text x="663" y="86" fill="#d7a8ff" font-size="40" font-weight="bold">+16.1</text>
-    <text x="174" y="153" fill="#f5eafa" font-size="23">Ages 65–74</text>
-    <text x="663" y="153" fill="#f5eafa" font-size="23">Ages 25–34</text>
+    <text x="174" y="153" fill="#f5eafa" font-size="23">Germany ahead · ages 65–74</text>
+    <text x="663" y="153" fill="#f5eafa" font-size="23">Estonia ahead · ages 25–34</text>
     <text x="450" y="153" fill="#d0bbdc" font-size="20">0</text>
   </g>
 </svg>
@@ -79,11 +79,13 @@ A 37-percentage-point swing between the two age groups
 :::
 
 ::: {.source}
-Nokwanele Pretty Gwebu and Kay-Lee Dramat · Eurostat, 2025
+Nokwanele Pretty Gwebu and Kay-Lee Dramat<br>
+MDSSB-MET-03 · Visual Communication and Data Storytelling<br>
+Data: Eurostat, 2025
 :::
 
 ::: {.notes}
-Kay-Lee: The two dots show the Estonia-minus-Germany gap on either side of zero. The right-hand dot shows Estonia ahead among adults aged 25 to 34. The left-hand dot shows Germany ahead among adults aged 65 to 74. That difference is 37 percentage points. The next slide shows the four estimates behind it.
+Kay-Lee: If I asked which country is ahead on digital skills, Estonia or Germany, you might expect one answer. These dots show gaps between the countries, with zero meaning the estimates are equal. Among 25- to 34-year-olds, the gap points towards Estonia. Among 65- to 74-year-olds, it points towards Germany. The dots are 37 percentage points apart. Pretty will show the four estimates that produce that result.
 :::
 
 ## Estonia leads at ages 25–34. Germany leads at ages 65–74.
@@ -144,7 +146,7 @@ Estonia leads by 16.1 points among younger adults. Germany leads by 20.9 among o
 :::
 
 ::: {.notes}
-Pretty: The bars use the same zero-to-100 scale. Estonia is ahead by 16.1 percentage points in the younger group. In the older group, Germany is ahead by 20.9 points. That gives a swing of 37 points in the Estonia-minus-Germany gap. These are survey-derived estimates for two groups in 2025.
+Pretty: Each bar is the share who meet Eurostat’s threshold for at least basic digital skills. On the left, Estonia is at 86.0% and Germany at 69.8%. On the right, Germany is at 41.2% and Estonia at 20.3%. The chart uses the same scale on both sides. The younger-group gap is 16.1 percentage points in Estonia’s favour, and the older-group gap is 20.9 points in Germany’s favour. Did this only happen in 2025?
 :::
 
 ## The reversal appears in all three survey years
@@ -164,10 +166,10 @@ Eurostat · isoc_sk_dskl_i21 · I_DSK2_BAB · percentage of individuals
 :::
 
 ::: {.notes}
-Kay-Lee: The ordering holds in 2021, 2023 and 2025 for both age groups. The older-group gap is larger in 2025 than in the earlier estimates shown. These are repeated survey snapshots of age groups. We use them to check whether the ordering recurs.
+Kay-Lee: Follow the ordering within each panel. Estonia stays ahead in the younger group, and Germany stays ahead in the older group. That holds in all three survey years. The size of Germany’s lead among older adults changes more noticeably: around 9 points in 2021, around 10 in 2023, and around 21 in 2025. The repeated reversal makes 2025 less of an isolated result, even though its size is different. These are separate survey snapshots. The lines show estimates for an age group in each survey year.
 :::
 
-## The younger group leads in all 27 EU countries
+## Ages 25–34 lead ages 65–74 in every EU country
 
 ::: {.subtitle}
 <span style="color:#f4c38c">Ages 25–34</span> · <span style="color:#a9d8e9">Ages 65–74</span> · 2025
@@ -184,7 +186,7 @@ Eurostat · isoc_sk_dskl_i21 · I_DSK2_BAB · percentage of individuals
 :::
 
 ::: {.notes}
-Kay-Lee: Each row compares the two age groups within one country. The distance between the marks shows the percentage-point gap. All 27 countries show the same ordering, with different distances between the marks.
+Kay-Lee: Now each row is one EU country. The distance between the dots is the gap between ages 25–34 and 65–74. The younger group has the higher estimate in every row, but look at Ireland and Estonia. Ireland’s gap is about 13 points and Estonia’s is about 66 points. The ordering is shared across the EU, but the size varies considerably. So if we want to know where the age gap is widest, we need to look at the distance, as well as which dot sits farther right.
 :::
 
 ## Digital skills across six age groups and 27 countries
@@ -200,13 +202,13 @@ Kay-Lee: Each row compares the two age groups within one country. The distance b
 :::
 
 ::: {.notes}
-Kay-Lee: This view adds the age groups between the two we have compared. Each country’s six bands run from youngest at the centre to oldest at the outside. The segments have equal size and do not encode population. Source: Eurostat, 2025.
+Kay-Lee: Pick a country and read its bands from the inside out. The centre starts with ages 16–24 and the outer band shows ages 65–74. Colour is the share reaching the skills threshold, and the area of each segment does not represent how many people live there. The circular view shows the age groups the previous chart skips. To see the oldest group more precisely, Pretty will take that outer age band and put selected countries on a common scale.
 :::
 
 ## At ages 65–74, the EU range runs from 7.3% to 69.6%
 
 ::: {.subtitle}
-62.3 percentage points separate Romania and Ireland in 2025
+62.4 percentage points separate Romania and Ireland in 2025
 :::
 
 ```{=html}
@@ -216,11 +218,11 @@ Kay-Lee: This view adds the age groups between the two we have compared. Each co
 ```
 
 ::: {.source}
-Eurostat · isoc_sk_dskl_i21 · Range shown to one decimal place.
+Eurostat · isoc_sk_dskl_i21 · Range calculated before rounding.
 :::
 
 ::: {.notes}
-Pretty: Ireland and Romania sit at opposite ends of the EU distribution for this age group. Germany and Estonia fall between them. The estimates establish how much the shares differ. Assessing why would need additional evidence.
+Pretty: Here the age group stays fixed at 65–74. Ireland is at 69.6% and Romania at 7.3%, with Germany and Estonia in between. The EU-wide range is 62.4 points when we calculate it from unrounded estimates. This is a different comparison from the last chart: it shows variation between countries among people of the same age. That gives us a reason to look more closely at Romania’s full age profile.
 :::
 
 ## Romania is below the EU benchmark in every age group
@@ -235,8 +237,8 @@ Share with at least basic digital skills, 2025
 <tbody>
 <tr><th scope="row">Estonia</th><td style="background:rgb(195, 153, 221);color:#2D1638">80.9%</td><td style="background:rgb(203, 160, 230);color:#2D1638">86.0%</td><td style="background:rgb(186, 145, 212);color:#2D1638">75.6%</td><td style="background:rgb(167, 128, 191);color:#2D1638">64.1%</td><td style="background:rgb(137, 101, 160);color:#fff4ff">46.6%</td><td style="background:rgb(93, 62, 113);color:#fff4ff">20.3%</td></tr>
 <tr><th scope="row">Germany</th><td style="background:rgb(164, 125, 188);color:#2D1638">62.3%</td><td style="background:rgb(176, 136, 201);color:#2D1638">69.8%</td><td style="background:rgb(174, 134, 199);color:#2D1638">68.3%</td><td style="background:rgb(162, 123, 186);color:#2D1638">61.0%</td><td style="background:rgb(151, 113, 174);color:#fff4ff">54.6%</td><td style="background:rgb(128, 93, 150);color:#fff4ff">41.2%</td></tr>
-<tr><th scope="row">Romania</th><td style="background:rgb(149, 111, 172);color:#fff4ff">53.3%</td><td style="background:rgb(140, 103, 162);color:#fff4ff">47.9%</td><td style="background:rgb(127, 92, 149);color:#fff4ff">40.4%</td><td style="background:rgb(111, 78, 132);color:#fff4ff">30.8%</td><td style="background:rgb(89, 59, 109);color:#fff4ff">18%</td><td style="background:rgb(71, 43, 90);color:#fff4ff">7.3%</td></tr>
-<tr><th scope="row">EU-27</th><td style="background:rgb(184, 143, 210);color:#2D1638">74.6%</td><td style="background:rgb(184, 143, 210);color:#2D1638">74.5%</td><td style="background:rgb(177, 137, 202);color:#2D1638">70.1%</td><td style="background:rgb(164, 125, 188);color:#2D1638">62.4%</td><td style="background:rgb(144, 107, 167);color:#fff4ff">50.5%</td><td style="background:rgb(114, 81, 136);color:#fff4ff">33.0%</td></tr>
+<tr><th scope="row">Romania</th><td style="background:rgb(149, 111, 172);color:#fff4ff">53.3%</td><td style="background:rgb(140, 103, 162);color:#fff4ff">47.9%</td><td style="background:rgb(127, 92, 149);color:#fff4ff">40.4%</td><td style="background:rgb(111, 78, 132);color:#fff4ff">30.8%</td><td style="background:rgb(89, 59, 109);color:#fff4ff">18.0%</td><td style="background:rgb(71, 43, 90);color:#fff4ff">7.3%</td></tr>
+<tr><th scope="row">EU-27</th><td style="background:rgb(184, 143, 210);color:#2D1638">74.6%</td><td style="background:rgb(184, 143, 210);color:#2D1638">74.5%</td><td style="background:rgb(177, 137, 202);color:#2D1638">70.1%</td><td style="background:rgb(164, 125, 188);color:#2D1638">62.3%</td><td style="background:rgb(144, 107, 167);color:#fff4ff">50.5%</td><td style="background:rgb(114, 81, 136);color:#fff4ff">33.0%</td></tr>
 </tbody>
 </table>
 ```
@@ -246,7 +248,7 @@ Eurostat · isoc_sk_dskl_i21 · Lighter cells indicate higher shares.
 :::
 
 ::: {.notes}
-Pretty: Romania’s estimate is below the EU aggregate across all six age groups. Among 65- to 74-year-olds, the shares are 7.3% and 33.0%, respectively. This broadens the analysis from a two-country reversal to a different pattern across the age profile.
+Pretty: Read Romania’s row against the EU-27 row. Romania falls below the aggregate in all six age groups. In the oldest group shown, the two estimates are 7.3% and 33.0%, around 26 points apart. This gives the low result on the previous slide more context. The same direction appears across the entire age profile. The EU figure here is Eurostat’s published aggregate.
 :::
 
 ## Where older adults can practise digital skills
@@ -280,7 +282,7 @@ One example from each country highlighted in the analysis
 :::
 
 ::: {.notes}
-Kay-Lee: We chose Germany and Estonia for the age-group reversal and Romania for its consistently low estimates against the EU benchmark. These are documented examples of support in those three settings. Programme evaluations would be needed to assess participation, learning outcomes or effects on national estimates.
+Kay-Lee: A national share can tell us where to ask about support. It takes local examples to see what support might look like. In Oschatz, a free course covered online banking. Tallinn Libraries offers guidance on everyday digital tasks, and Romania’s Hi Digital programme gives adults aged 65 and over a place to practise smartphone and online tasks. The examples span different settings: a course, a library and a foundation programme. They show three ways help can be organised. To learn who actually benefits, we would need evidence on who attends, what they learn and whether they can use it later.
 :::
 
 ## National averages can hide who needs support
@@ -294,7 +296,7 @@ The Estonia–Germany ordering changes between age groups and repeats across thr
 The wide range across countries at ages 65–74 shows why local context matters when planning support.
 
 ::: {.notes}
-Pretty: A national ranking can change with the age group you look at. Kay-Lee: For someone planning digital support, start by checking the age breakdown and then use local evidence to decide what kind of help people need.
+Pretty: If you compare countries on digital skills, show the age breakdown next to the national figure. We saw why when the same two countries changed places depending on the age group. Kay-Lee: If we’re planning support, that breakdown tells us where to ask better questions. Local evidence can tell us which tasks people struggle with and where they would feel comfortable practising.
 :::
 
 ## How the comparison was built
@@ -312,7 +314,7 @@ Pretty: A national ranking can change with the age group you look at. Kay-Lee: F
 :::
 
 ::: {.notes}
-Pretty: We take differences from the unrounded estimates, then round for display. The country comparison and the cross-year chart use the same Eurostat measure.
+Pretty: Eurostat uses reported digital activities to estimate the share that meets the threshold for at least basic overall digital skills. Our extract covers six age groups, all 27 member states and the EU aggregate. For a country comparison, we hold the year and age group fixed and subtract the two percentages before rounding. That’s why subtracting two printed chart labels can give you a slightly different result.
 :::
 
 ## What the estimates can tell us
@@ -326,6 +328,6 @@ Pretty: We take differences from the unrounded estimates, then round for display
 ```
 
 ::: {.notes}
-Kay-Lee: The age groups compare different people at each survey point. We describe patterns in the estimates and their recurrence. We have not tested whether the differences are statistically significant or estimated programme effects.
+Kay-Lee: I’d keep three limits in mind. First, the indicator comes from reported digital activities. Second, the oldest age band we can describe here is 65–74. Third, these comparisons describe group-level estimates in separate surveys. We cannot use them to follow individuals as they age, and we did not test significance or causal explanations. The conclusion we can defend is specific: the ordering reverses across the two age groups and appears in each of the three years shown.
 :::
 
