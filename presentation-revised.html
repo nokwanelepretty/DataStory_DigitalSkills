@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/tabby.min.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
+
+  <title>Digital progress—for whom? – presentation-revised</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="site_libs/revealjs/dist/theme/quarto-85c9fbf6f7392447b33c857e2094ad8e.css">
+  <link href="site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+  <style>
+  .reveal { --paper:#f5eafa; --muted:#d0bbdc; --accent:#f4c38c; color:var(--paper); font:28px/1.35 Arial,sans-serif; }
+  .reveal .slide-background { background-color:#2D1638; }
+  .reveal .slides section { text-align:center; }
+  .reveal h2 { color:var(--paper); font:700 49px/1.12 Georgia,serif; text-transform:none; letter-spacing:0; max-width:1100px; margin:0 auto 18px; }
+  .reveal p { max-width:1010px; margin:12px auto; }
+  .reveal a { color:var(--accent); text-decoration:underline; }
+  .reveal .subtitle,.reveal .source { color:var(--muted); }
+  .reveal .subtitle { font-size:23px; }
+  .reveal .source { font-size:17px; margin:12px auto 0; }
+  .reveal .visual { width:min(100%,1080px); margin:16px auto 0; }
+  .reveal .visual svg { display:block; margin:0 auto; max-height:430px; }
+  .reveal .visual img { display:block; width:auto; height:475px; max-width:100%; margin:0 auto; object-fit:contain; }
+  .reveal .cover h2 { font-size:76px; }
+  .reveal .takeaway { color:var(--accent); font-size:29px; font-weight:bold; margin-top:16px; }
+  .reveal .cover-visual { max-width:900px; margin:26px auto 16px; }
+  .reveal .cover-visual svg { display:block; width:100%; margin:auto; }
+  .reveal .cards { display:flex; gap:20px; max-width:1080px; margin:30px auto 18px; align-items:stretch; }
+  .reveal .card { flex:1; padding:24px 20px; border:1px solid #9a78aa; border-radius:12px; background:#3a2247; }
+  .reveal .card h3 { font:700 26px/1.2 Arial,sans-serif; text-transform:none; color:var(--accent); margin:10px 0; }
+  .reveal .card p { font-size:22px; margin:10px auto 0; }
+  .reveal .flag { display:block; width:50px; height:32px; border:1px solid #bca7c5; margin:0 auto 16px; }
+  .reveal .flag-de { background:linear-gradient(#000 33.33%,#dd0000 33.33% 66.67%,#ffce00 66.67%); }
+  .reveal .flag-ee { background:linear-gradient(#0072ce 33.33%,#000 33.33% 66.67%,#fff 66.67%); }
+  .reveal .flag-ro { background:linear-gradient(90deg,#002b7f 33.33%,#fcd116 33.33% 66.67%,#ce1126 66.67%); }
+  .reveal .heatmap { width:min(100%,1040px); margin:24px auto; border-collapse:separate; border-spacing:6px; font-size:22px; }
+  .reveal .heatmap th,.reveal .heatmap td { text-align:center; border:0; padding:10px; }
+  .reveal .heatmap tbody th { text-align:left; }
+  .reveal .heatmap td { border-radius:4px; font-weight:bold; }
+  .reveal .slide-number { color:var(--paper); }
+  </style>
+</head>
+<body class="quarto-dark">
+  <div class="reveal">
+    <div class="slides">
+
+
+<section id="digital-progressfor-whom" class="slide level2 cover center">
+<h2>Digital progress—for whom?</h2>
+<div class="subtitle">
+<p>Age and digital skills in the European Union</p>
+</div>
+<div class="cover-visual">
+<svg viewbox="-25 0 950 182" role="img" aria-label="The Estonia-minus-Germany gap changes from plus 16.1 percentage points at ages 25–34 to minus 20.9 at ages 65–74." xmlns="http://www.w3.org/2000/svg">
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="24" fill="#d0bbdc" font-size="21">Estonia minus Germany · percentage points · 2025</text>
+    <line x1="120" y1="112" x2="780" y2="112" stroke="#9477a2" stroke-width="2"></line>
+    <line x1="450" y1="100" x2="450" y2="124" stroke="#f5eafa" stroke-width="2"></line>
+    <circle cx="174" cy="112" r="10" fill="#ffba9b"></circle>
+    <circle cx="663" cy="112" r="10" fill="#d7a8ff"></circle>
+    <text x="174" y="86" fill="#ffba9b" font-size="40" font-weight="bold">−20.9</text>
+    <text x="663" y="86" fill="#d7a8ff" font-size="40" font-weight="bold">+16.1</text>
+    <text x="174" y="153" fill="#f5eafa" font-size="23">Germany ahead · ages 65–74</text>
+    <text x="663" y="153" fill="#f5eafa" font-size="23">Estonia ahead · ages 25–34</text>
+    <text x="450" y="153" fill="#d0bbdc" font-size="20">0</text>
+  </g>
+</svg>
+</div>
+<div class="takeaway">
+<p>A 37-percentage-point swing between the two age groups</p>
+</div>
+<div class="source">
+<p>Nokwanele Pretty Gwebu and Kay-Lee Dramat<br> MDSSB-MET-03 · Visual Communication and Data Storytelling<br> Data: Eurostat, 2025</p>
+</div>
+<aside class="notes">
+<p>Kay-Lee: If I asked which country is ahead on digital skills, Estonia or Germany, you might expect one answer. These dots show gaps between the countries, with zero meaning the estimates are equal. Among 25- to 34-year-olds, the gap points towards Estonia. Among 65- to 74-year-olds, it points towards Germany. The dots are 37 percentage points apart. Pretty will show the four estimates that produce that result.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="estonia-leads-at-ages-2534.-germany-leads-at-ages-6574." class="slide level2 center">
+<h2>Estonia leads at ages 25–34. Germany leads at ages 65–74.</h2>
+<div class="subtitle">
+<p>Share with at least basic digital skills, 2025</p>
+</div>
+<div class="visual">
+<svg viewbox="-45 0 1090 245" style="width:100%;height:auto" role="img" aria-label="Among adults aged 25 to 34, Estonia led Germany 86.0 to 69.8 percent. Among adults aged 65 to 74, Germany led Estonia 41.2 to 20.3 percent." xmlns="http://www.w3.org/2000/svg">
+  <g font-family="Arial, sans-serif" fill="#f5eafa">
+    <text x="0" y="34" font-size="32" font-weight="bold">Ages 25–34</text>
+    <text x="580" y="34" font-size="32" font-weight="bold">Ages 65–74</text>
+
+    <g font-size="24">
+      <text x="0" y="103">Estonia</text>
+      <text x="0" y="171">Germany</text>
+      <text x="580" y="103">Estonia</text>
+      <text x="580" y="171">Germany</text>
+    </g>
+
+    <rect x="115" y="74" width="257.91" height="40" rx="3" fill="#d7a8ff"></rect>
+    <rect x="115" y="142" width="209.49" height="40" rx="3" fill="#ffba9b"></rect>
+    <rect x="695" y="74" width="60.81" height="40" rx="3" fill="#d7a8ff"></rect>
+    <rect x="695" y="142" width="123.48" height="40" rx="3" fill="#ffba9b"></rect>
+
+    <g font-size="25" font-weight="bold">
+      <text x="385" y="103" fill="#d7a8ff">86.0%</text>
+      <text x="337" y="171" fill="#ffba9b">69.8%</text>
+      <text x="768" y="103" fill="#d7a8ff">20.3%</text>
+      <text x="831" y="171" fill="#ffba9b">41.2%</text>
+    </g>
+
+    <path d="M115 205 H415 M695 205 H995" stroke="#d0bbdc" stroke-width="2"></path>
+    <g font-size="18" text-anchor="middle" fill="#d0bbdc">
+      <text x="115" y="231">0%</text>
+      <text x="265" y="231">50%</text>
+      <text x="415" y="231">100%</text>
+      <text x="695" y="231">0%</text>
+      <text x="845" y="231">50%</text>
+      <text x="995" y="231">100%</text>
+    </g>
+
+  </g>
+</svg>
+</div>
+<div class="source">
+<p>Eurostat · isoc_sk_dskl_i21 · Gaps calculated from unrounded estimates.</p>
+</div>
+<div class="takeaway">
+<p>Estonia leads by 16.1 points among younger adults. Germany leads by 20.9 among older adults.</p>
+</div>
+<aside class="notes">
+<p>Pretty: Each bar is the share who meet Eurostat’s threshold for at least basic digital skills. On the left, Estonia is at 86.0% and Germany at 69.8%. On the right, Germany is at 41.2% and Estonia at 20.3%. The chart uses the same scale on both sides. The younger-group gap is 16.1 percentage points in Estonia’s favour, and the older-group gap is 20.9 points in Germany’s favour. Did this only happen in 2025?</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="the-reversal-appears-in-all-three-survey-years" class="slide level2 center">
+<h2>The reversal appears in all three survey years</h2>
+<div class="subtitle">
+<p><span style="color:#d7a8ff">Estonia</span> · <span style="color:#ffba9b">Germany</span> · Share with at least basic digital skills</p>
+</div>
+<div class="visual">
+<svg viewbox="0 0 1120 460" role="img" aria-label="Estonia leads Germany among ages 25–34 in 2021, 2023 and 2025. Germany leads Estonia among ages 65–74 in each year." xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><text x="65" y="28" fill="#f5eafa" font-size="30" font-family="Arial,sans-serif" text-anchor="start">Ages 25–34</text><line x1="65" y1="375.0" x2="495" y2="375.0" stroke="#725781" stroke-width="1"></line><text x="56" y="381.0" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">0%</text><line x1="65" y1="308.75" x2="495" y2="308.75" stroke="#725781" stroke-width="1"></line><text x="56" y="314.75" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">25%</text><line x1="65" y1="242.5" x2="495" y2="242.5" stroke="#725781" stroke-width="1"></line><text x="56" y="248.5" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">50%</text><line x1="65" y1="176.25" x2="495" y2="176.25" stroke="#725781" stroke-width="1"></line><text x="56" y="182.25" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">75%</text><line x1="65" y1="110.0" x2="495" y2="110.0" stroke="#725781" stroke-width="1"></line><text x="56" y="116.0" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">100%</text><circle cx="95" cy="168.459" r="6" fill="#d7a8ff"></circle><text x="95" y="153.459" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">77.9%</text><circle cx="275" cy="150.651" r="6" fill="#d7a8ff"></circle><text x="275" y="135.651" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">84.7%</text><circle cx="455" cy="147.17950000000002" r="6" fill="#d7a8ff"></circle><text x="455" y="132.17950000000002" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">86.0%</text><polyline points="95,168.459 275,150.651 455,147.17950000000002" fill="none" stroke="#d7a8ff" stroke-width="4"></polyline><circle cx="95" cy="219.127" r="6" fill="#ffba9b"></circle><text x="95" y="204.127" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">58.8%</text><circle cx="275" cy="206.036" r="6" fill="#ffba9b"></circle><text x="275" y="191.036" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">63.8%</text><circle cx="455" cy="189.9505" r="6" fill="#ffba9b"></circle><text x="455" y="174.9505" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">69.8%</text><polyline points="95,219.127 275,206.036 455,189.9505" fill="none" stroke="#ffba9b" stroke-width="4"></polyline><text x="95" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2021</text><text x="275" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2023</text><text x="455" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2025</text><text x="635" y="28" fill="#f5eafa" font-size="30" font-family="Arial,sans-serif" text-anchor="start">Ages 65–74</text><line x1="635" y1="375.0" x2="1065" y2="375.0" stroke="#725781" stroke-width="1"></line><text x="626" y="381.0" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">0%</text><line x1="635" y1="308.75" x2="1065" y2="308.75" stroke="#725781" stroke-width="1"></line><text x="626" y="314.75" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">25%</text><line x1="635" y1="242.5" x2="1065" y2="242.5" stroke="#725781" stroke-width="1"></line><text x="626" y="248.5" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">50%</text><line x1="635" y1="176.25" x2="1065" y2="176.25" stroke="#725781" stroke-width="1"></line><text x="626" y="182.25" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">75%</text><line x1="635" y1="110.0" x2="1065" y2="110.0" stroke="#725781" stroke-width="1"></line><text x="626" y="116.0" fill="#d0bbdc" font-size="16" font-family="Arial,sans-serif" text-anchor="end">100%</text><circle cx="665" cy="324.9415" r="6" fill="#d7a8ff"></circle><text x="665" y="309.9415" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">18.9%</text><circle cx="845" cy="314.92449999999997" r="6" fill="#d7a8ff"></circle><text x="845" y="299.92449999999997" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">22.7%</text><circle cx="1025" cy="321.2845" r="6" fill="#d7a8ff"></circle><text x="1025" y="306.2845" fill="#d7a8ff" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">20.3%</text><polyline points="665,324.9415 845,314.92449999999997 1025,321.2845" fill="none" stroke="#d7a8ff" stroke-width="4"></polyline><circle cx="665" cy="301.012" r="6" fill="#ffba9b"></circle><text x="665" y="286.012" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">27.9%</text><circle cx="845" cy="288.663" r="6" fill="#ffba9b"></circle><text x="845" y="273.663" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">32.6%</text><circle cx="1025" cy="265.92600000000004" r="6" fill="#ffba9b"></circle><text x="1025" y="250.92600000000004" fill="#ffba9b" font-size="23" font-family="Arial,sans-serif" text-anchor="middle">41.2%</text><polyline points="665,301.012 845,288.663 1025,265.92600000000004" fill="none" stroke="#ffba9b" stroke-width="4"></polyline><text x="665" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2021</text><text x="845" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2023</text><text x="1025" y="415" fill="#d0bbdc" font-size="22" font-family="Arial,sans-serif" text-anchor="middle">2025</text></svg>
+</div>
+<div class="source">
+<p>Eurostat · isoc_sk_dskl_i21 · I_DSK2_BAB · percentage of individuals</p>
+</div>
+<aside class="notes">
+<p>Kay-Lee: Follow the ordering within each panel. Estonia stays ahead in the younger group, and Germany stays ahead in the older group. That holds in all three survey years. The size of Germany’s lead among older adults changes more noticeably: around 9 points in 2021, around 10 in 2023, and around 21 in 2025. The repeated reversal makes 2025 less of an isolated result, even though its size is different. These are separate survey snapshots. The lines show estimates for an age group in each survey year.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="ages-2534-lead-ages-6574-in-every-eu-country" class="slide level2 center">
+<h2>Ages 25–34 lead ages 65–74 in every EU country</h2>
+<div class="subtitle">
+<p><span style="color:#f4c38c">Ages 25–34</span> · <span style="color:#a9d8e9">Ages 65–74</span> · 2025</p>
+</div>
+<div class="visual">
+<svg viewbox="0 0 1120 465" role="img" aria-label="Paired estimates by country. In each EU member state, ages 25–34 have a higher estimate than ages 65–74." xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><text x="0" y="27" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Ireland</text><line x1="369.779" y1="22" x2="411.59" y2="22" stroke="#9579a3" stroke-width="2"></line><circle cx="369.779" cy="22" r="4.7" fill="#a9d8e9"></circle><circle cx="411.59" cy="22" r="4.7" fill="#f4c38c"></circle><text x="0" y="55" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Netherlands</text><line x1="366.116" y1="50" x2="435.746" y2="50" stroke="#9579a3" stroke-width="2"></line><circle cx="366.116" cy="50" r="4.7" fill="#a9d8e9"></circle><circle cx="435.746" cy="50" r="4.7" fill="#f4c38c"></circle><text x="0" y="83" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Denmark</text><line x1="343.874" y1="78" x2="436.274" y2="78" stroke="#9579a3" stroke-width="2"></line><circle cx="343.874" cy="78" r="4.7" fill="#a9d8e9"></circle><circle cx="436.274" cy="78" r="4.7" fill="#f4c38c"></circle><text x="0" y="111" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Finland</text><line x1="314.966" y1="106" x2="441.554" y2="106" stroke="#9579a3" stroke-width="2"></line><circle cx="314.966" cy="106" r="4.7" fill="#a9d8e9"></circle><circle cx="441.554" cy="106" r="4.7" fill="#f4c38c"></circle><text x="0" y="139" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Austria</text><line x1="294.902" y1="134" x2="391.13" y2="134" stroke="#9579a3" stroke-width="2"></line><circle cx="294.902" cy="134" r="4.7" fill="#a9d8e9"></circle><circle cx="391.13" cy="134" r="4.7" fill="#f4c38c"></circle><text x="0" y="167" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Luxembourg</text><line x1="282.395" y1="162" x2="373.80499999999995" y2="162" stroke="#9579a3" stroke-width="2"></line><circle cx="282.395" cy="162" r="4.7" fill="#a9d8e9"></circle><circle cx="373.80499999999995" cy="162" r="4.7" fill="#f4c38c"></circle><text x="0" y="195" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Sweden</text><line x1="282.23" y1="190" x2="410.501" y2="190" stroke="#9579a3" stroke-width="2"></line><circle cx="282.23" cy="190" r="4.7" fill="#a9d8e9"></circle><circle cx="410.501" cy="190" r="4.7" fill="#f4c38c"></circle><text x="0" y="223" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">France</text><line x1="278.204" y1="218" x2="395.91499999999996" y2="218" stroke="#9579a3" stroke-width="2"></line><circle cx="278.204" cy="218" r="4.7" fill="#a9d8e9"></circle><circle cx="395.91499999999996" cy="218" r="4.7" fill="#f4c38c"></circle><text x="0" y="251" fill="#f5eafa" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Germany</text><line x1="275.828" y1="246" x2="370.43899999999996" y2="246" stroke="#9579a3" stroke-width="2"></line><circle cx="275.828" cy="246" r="4.7" fill="#a9d8e9"></circle><circle cx="370.43899999999996" cy="246" r="4.7" fill="#f4c38c"></circle><text x="0" y="279" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Belgium</text><line x1="270.317" y1="274" x2="392.186" y2="274" stroke="#9579a3" stroke-width="2"></line><circle cx="270.317" cy="274" r="4.7" fill="#a9d8e9"></circle><circle cx="392.186" cy="274" r="4.7" fill="#f4c38c"></circle><text x="0" y="307" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Spain</text><line x1="253.091" y1="302" x2="406.409" y2="302" stroke="#9579a3" stroke-width="2"></line><circle cx="253.091" cy="302" r="4.7" fill="#a9d8e9"></circle><circle cx="406.409" cy="302" r="4.7" fill="#f4c38c"></circle><text x="0" y="335" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Italy</text><line x1="230.321" y1="330" x2="367.9309999999999" y2="330" stroke="#9579a3" stroke-width="2"></line><circle cx="230.321" cy="330" r="4.7" fill="#a9d8e9"></circle><circle cx="367.9309999999999" cy="330" r="4.7" fill="#f4c38c"></circle><text x="0" y="363" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Czechia</text><line x1="224.14999999999998" y1="358" x2="430.86199999999997" y2="358" stroke="#9579a3" stroke-width="2"></line><circle cx="224.14999999999998" cy="358" r="4.7" fill="#a9d8e9"></circle><circle cx="430.86199999999997" cy="358" r="4.7" fill="#f4c38c"></circle><text x="0" y="391" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Hungary</text><line x1="221.279" y1="386" x2="369.44899999999996" y2="386" stroke="#9579a3" stroke-width="2"></line><circle cx="221.279" cy="386" r="4.7" fill="#a9d8e9"></circle><circle cx="369.44899999999996" cy="386" r="4.7" fill="#f4c38c"></circle><text x="140.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">0%</text><text x="305.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">50%</text><text x="470.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">100%</text><text x="570" y="27" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Malta</text><line x1="785.8340000000001" y1="22" x2="985.979" y2="22" stroke="#9579a3" stroke-width="2"></line><circle cx="785.8340000000001" cy="22" r="4.7" fill="#a9d8e9"></circle><circle cx="985.979" cy="22" r="4.7" fill="#f4c38c"></circle><text x="570" y="55" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Slovakia</text><line x1="783.359" y1="50" x2="930.4399999999999" y2="50" stroke="#9579a3" stroke-width="2"></line><circle cx="783.359" cy="50" r="4.7" fill="#a9d8e9"></circle><circle cx="930.4399999999999" cy="50" r="4.7" fill="#f4c38c"></circle><text x="570" y="83" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Cyprus</text><line x1="781.478" y1="78" x2="952.781" y2="78" stroke="#9579a3" stroke-width="2"></line><circle cx="781.478" cy="78" r="4.7" fill="#a9d8e9"></circle><circle cx="952.781" cy="78" r="4.7" fill="#f4c38c"></circle><text x="570" y="111" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Croatia</text><line x1="779.531" y1="106" x2="992.249" y2="106" stroke="#9579a3" stroke-width="2"></line><circle cx="779.531" cy="106" r="4.7" fill="#a9d8e9"></circle><circle cx="992.249" cy="106" r="4.7" fill="#f4c38c"></circle><text x="570" y="139" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Portugal</text><line x1="778.145" y1="134" x2="973.01" y2="134" stroke="#9579a3" stroke-width="2"></line><circle cx="778.145" cy="134" r="4.7" fill="#a9d8e9"></circle><circle cx="973.01" cy="134" r="4.7" fill="#f4c38c"></circle><text x="570" y="167" fill="#f5eafa" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Estonia</text><line x1="776.891" y1="162" x2="993.701" y2="162" stroke="#9579a3" stroke-width="2"></line><circle cx="776.891" cy="162" r="4.7" fill="#a9d8e9"></circle><circle cx="993.701" cy="162" r="4.7" fill="#f4c38c"></circle><text x="570" y="195" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Latvia</text><line x1="773.129" y1="190" x2="938.096" y2="190" stroke="#9579a3" stroke-width="2"></line><circle cx="773.129" cy="190" r="4.7" fill="#a9d8e9"></circle><circle cx="938.096" cy="190" r="4.7" fill="#f4c38c"></circle><text x="570" y="223" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Slovenia</text><line x1="769.103" y1="218" x2="912.257" y2="218" stroke="#9579a3" stroke-width="2"></line><circle cx="769.103" cy="218" r="4.7" fill="#a9d8e9"></circle><circle cx="912.257" cy="218" r="4.7" fill="#f4c38c"></circle><text x="570" y="251" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Lithuania</text><line x1="758.477" y1="246" x2="972.284" y2="246" stroke="#9579a3" stroke-width="2"></line><circle cx="758.477" cy="246" r="4.7" fill="#a9d8e9"></circle><circle cx="972.284" cy="246" r="4.7" fill="#f4c38c"></circle><text x="570" y="279" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Greece</text><line x1="755.408" y1="274" x2="949.052" y2="274" stroke="#9579a3" stroke-width="2"></line><circle cx="755.408" cy="274" r="4.7" fill="#a9d8e9"></circle><circle cx="949.052" cy="274" r="4.7" fill="#f4c38c"></circle><text x="570" y="307" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Poland</text><line x1="750.689" y1="302" x2="959.909" y2="302" stroke="#9579a3" stroke-width="2"></line><circle cx="750.689" cy="302" r="4.7" fill="#a9d8e9"></circle><circle cx="959.909" cy="302" r="4.7" fill="#f4c38c"></circle><text x="570" y="335" fill="#d0bbdc" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Bulgaria</text><line x1="741.185" y1="330" x2="896.813" y2="330" stroke="#9579a3" stroke-width="2"></line><circle cx="741.185" cy="330" r="4.7" fill="#a9d8e9"></circle><circle cx="896.813" cy="330" r="4.7" fill="#f4c38c"></circle><text x="570" y="363" fill="#f5eafa" font-size="18" font-family="Arial,sans-serif" text-anchor="start">Romania</text><line x1="733.958" y1="358" x2="868.202" y2="358" stroke="#9579a3" stroke-width="2"></line><circle cx="733.958" cy="358" r="4.7" fill="#a9d8e9"></circle><circle cx="868.202" cy="358" r="4.7" fill="#f4c38c"></circle><text x="710.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">0%</text><text x="875.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">50%</text><text x="1040.0" y="435" fill="#d0bbdc" font-size="17" font-family="Arial,sans-serif" text-anchor="middle">100%</text></svg>
+</div>
+<div class="source">
+<p>Eurostat · isoc_sk_dskl_i21 · I_DSK2_BAB · percentage of individuals</p>
+</div>
+<aside class="notes">
+<p>Kay-Lee: Now each row is one EU country. The distance between the dots is the gap between ages 25–34 and 65–74. The younger group has the higher estimate in every row, but look at Ireland and Estonia. Ireland’s gap is about 13 points and Estonia’s is about 66 points. The ordering is shared across the EU, but the size varies considerably. So if we want to know where the age gap is widest, we need to look at the distance, as well as which dot sits farther right.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="digital-skills-across-six-age-groups-and-27-countries" class="slide level2 center">
+<h2>Digital skills across six age groups and 27 countries</h2>
+<div class="visual">
+<img src="images/europe_digital_skills_lifted.png" alt="Circular visual of 27 EU countries, each with six age bands in 2025">
+</div>
+<div class="source">
+<p>27 EU countries · Six age groups · 2025<br>Read from youngest on the inside to oldest on the outside. Colour shows the share with at least basic digital skills.</p>
+</div>
+<aside class="notes">
+<p>Kay-Lee: Pick a country and read its bands from the inside out. The centre starts with ages 16–24 and the outer band shows ages 65–74. Colour is the share reaching the skills threshold, and the area of each segment does not represent how many people live there. The circular view shows the age groups the previous chart skips. To see the oldest group more precisely, Pretty will take that outer age band and put selected countries on a common scale.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="at-ages-6574-the-eu-range-runs-from-7.3-to-69.6" class="slide level2 center">
+<h2>At ages 65–74, the EU range runs from 7.3% to 69.6%</h2>
+<div class="subtitle">
+<p>62.4 percentage points separate Romania and Ireland in 2025</p>
+</div>
+<div class="visual">
+<svg viewbox="-65 0 1120 360" role="img" aria-label="Ireland 69.6 percent, Germany 41.2, Estonia 20.3, Romania 7.3." xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto"><text x="0" y="65" fill="#f5eafa" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Ireland</text><rect x="190" y="35" width="696.3" height="44" fill="#f4c38c"></rect><text x="901.3" y="68" fill="#f4c38c" font-size="30" font-family="Arial,sans-serif" text-anchor="start">69.6%</text><text x="0" y="150" fill="#f5eafa" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Germany</text><rect x="190" y="120" width="411.59999999999997" height="44" fill="#f4c38c"></rect><text x="616.5999999999999" y="153" fill="#f4c38c" font-size="30" font-family="Arial,sans-serif" text-anchor="start">41.2%</text><text x="0" y="235" fill="#f5eafa" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Estonia</text><rect x="190" y="205" width="202.7" height="44" fill="#f4c38c"></rect><text x="407.7" y="238" fill="#f4c38c" font-size="30" font-family="Arial,sans-serif" text-anchor="start">20.3%</text><text x="0" y="320" fill="#f5eafa" font-size="29" font-family="Arial,sans-serif" text-anchor="start">Romania</text><rect x="190" y="290" width="72.6" height="44" fill="#f4c38c"></rect><text x="277.6" y="323" fill="#f4c38c" font-size="30" font-family="Arial,sans-serif" text-anchor="start">7.3%</text></svg>
+</div>
+<div class="source">
+<p>Eurostat · isoc_sk_dskl_i21 · Range calculated before rounding.</p>
+</div>
+<aside class="notes">
+<p>Pretty: Here the age group stays fixed at 65–74. Ireland is at 69.6% and Romania at 7.3%, with Germany and Estonia in between. The EU-wide range is 62.4 points when we calculate it from unrounded estimates. This is a different comparison from the last chart: it shows variation between countries among people of the same age. That gives us a reason to look more closely at Romania’s full age profile.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="romania-is-below-the-eu-benchmark-in-every-age-group" class="slide level2 center">
+<h2>Romania is below the EU benchmark in every age group</h2>
+<div class="subtitle">
+<p>Share with at least basic digital skills, 2025</p>
+</div>
+<table class="heatmap caption-top" aria-label="Digital skills percentages by age group, 2025">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th" scope="col">Country or EU aggregate</th>
+<th data-quarto-table-cell-role="th" scope="col">16–24</th>
+<th data-quarto-table-cell-role="th" scope="col">25–34</th>
+<th data-quarto-table-cell-role="th" scope="col">35–44</th>
+<th data-quarto-table-cell-role="th" scope="col">45–54</th>
+<th data-quarto-table-cell-role="th" scope="col">55–64</th>
+<th data-quarto-table-cell-role="th" scope="col">65–74</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">Estonia</th>
+<td style="background: rgb(195, 153, 221); color: #2D1638">80.9%</td>
+<td style="background: rgb(203, 160, 230); color: #2D1638">86.0%</td>
+<td style="background: rgb(186, 145, 212); color: #2D1638">75.6%</td>
+<td style="background: rgb(167, 128, 191); color: #2D1638">64.1%</td>
+<td style="background: rgb(137, 101, 160); color: #fff4ff">46.6%</td>
+<td style="background: rgb(93, 62, 113); color: #fff4ff">20.3%</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th" scope="row">Germany</th>
+<td style="background: rgb(164, 125, 188); color: #2D1638">62.3%</td>
+<td style="background: rgb(176, 136, 201); color: #2D1638">69.8%</td>
+<td style="background: rgb(174, 134, 199); color: #2D1638">68.3%</td>
+<td style="background: rgb(162, 123, 186); color: #2D1638">61.0%</td>
+<td style="background: rgb(151, 113, 174); color: #fff4ff">54.6%</td>
+<td style="background: rgb(128, 93, 150); color: #fff4ff">41.2%</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th" scope="row">Romania</th>
+<td style="background: rgb(149, 111, 172); color: #fff4ff">53.3%</td>
+<td style="background: rgb(140, 103, 162); color: #fff4ff">47.9%</td>
+<td style="background: rgb(127, 92, 149); color: #fff4ff">40.4%</td>
+<td style="background: rgb(111, 78, 132); color: #fff4ff">30.8%</td>
+<td style="background: rgb(89, 59, 109); color: #fff4ff">18.0%</td>
+<td style="background: rgb(71, 43, 90); color: #fff4ff">7.3%</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th" scope="row">EU-27</th>
+<td style="background: rgb(184, 143, 210); color: #2D1638">74.6%</td>
+<td style="background: rgb(184, 143, 210); color: #2D1638">74.5%</td>
+<td style="background: rgb(177, 137, 202); color: #2D1638">70.1%</td>
+<td style="background: rgb(164, 125, 188); color: #2D1638">62.3%</td>
+<td style="background: rgb(144, 107, 167); color: #fff4ff">50.5%</td>
+<td style="background: rgb(114, 81, 136); color: #fff4ff">33.0%</td>
+</tr>
+</tbody>
+</table>
+<div class="source">
+<p>Eurostat · isoc_sk_dskl_i21 · Lighter cells indicate higher shares.</p>
+</div>
+<aside class="notes">
+<p>Pretty: Read Romania’s row against the EU-27 row. Romania falls below the aggregate in all six age groups. In the oldest group shown, the two estimates are 7.3% and 33.0%, around 26 points apart. This gives the low result on the previous slide more context. The same direction appears across the entire age profile. The EU figure here is Eurostat’s published aggregate.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="where-older-adults-can-practise-digital-skills" class="slide level2 center">
+<h2>Where older adults can practise digital skills</h2>
+<div class="subtitle">
+<p>One example from each country highlighted in the analysis</p>
+</div>
+<div class="cards">
+  <div class="card">
+    <span class="flag flag-de" aria-hidden="true"></span>
+    <h3>Germany</h3>
+    <p>Free online banking course in Oschatz, offered by Sparkasse Leipzig and VHS Nordsachsen.</p>
+  </div>
+  <div class="card">
+    <span class="flag flag-ee" aria-hidden="true"></span>
+    <h3>Estonia</h3>
+    <p>Tallinn Libraries offers older adults individual and group digital guidance.</p>
+  </div>
+  <div class="card">
+    <span class="flag flag-ro" aria-hidden="true"></span>
+    <h3>Romania</h3>
+    <p>Hi Digital offers adults aged 65+ workshops on smartphones, online payments and safety.</p>
+  </div>
+</div>
+<div class="source">
+<p><a href="https://www.sparkasse-leipzig.de/de/home/ihre-sparkasse/pressecenter/details.html?news=v1m8271">Sparkasse Leipzig</a> · <a href="https://tallinnaraamatukogud.ee/onnelik-ja-nutikas-seenior/">Tallinn Libraries</a> · <a href="https://fundatia-vodafone.ro/proiecte/hi-digital/">Vodafone Foundation Romania</a></p>
+</div>
+<aside class="notes">
+<p>Kay-Lee: A national share can tell us where to ask about support. It takes local examples to see what support might look like. In Oschatz, a free course covered online banking. Tallinn Libraries offers guidance on everyday digital tasks, and Romania’s Hi Digital programme gives adults aged 65 and over a place to practise smartphone and online tasks. The examples span different settings: a course, a library and a foundation programme. They show three ways help can be organised. To learn who actually benefits, we would need evidence on who attends, what they learn and whether they can use it later.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="national-averages-can-hide-who-needs-support" class="slide level2 center">
+<h2>National averages can hide who needs support</h2>
+<div class="takeaway">
+<p>Show the age breakdown alongside the national estimate.</p>
+</div>
+<p>The Estonia–Germany ordering changes between age groups and repeats across three survey years.</p>
+<p>The wide range across countries at ages 65–74 shows why local context matters when planning support.</p>
+<aside class="notes">
+<p>Pretty: If you compare countries on digital skills, show the age breakdown next to the national figure. We saw why when the same two countries changed places depending on the age group. Kay-Lee: If we’re planning support, that breakdown tells us where to ask better questions. Local evidence can tell us which tasks people struggle with and where they would feel comfortable practising.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="how-the-comparison-was-built" class="slide level2 center">
+<h2>How the comparison was built</h2>
+<div class="cards">
+  <div class="card"><h3>Measure</h3><p>Share with at least basic overall digital skills, based on reported activities.</p></div>
+  <div class="card"><h3>Coverage</h3><p>27 EU countries and the EU-27 aggregate. Six age bands from 16 to 74. Survey years 2021, 2023 and 2025.</p></div>
+  <div class="card"><h3>Calculation</h3><p>Subtract country shares within the same year and age band. Report differences in percentage points.</p></div>
+</div>
+<div class="source">
+<p><a href="https://ec.europa.eu/eurostat/databrowser/view/isoc_sk_dskl_i21/default/table?lang=en">Eurostat dataset</a> · isoc_sk_dskl_i21 · I_DSK2_BAB · PC_IND · <a href="./index.html">Accompanying report</a></p>
+</div>
+<aside class="notes">
+<p>Pretty: Eurostat uses reported digital activities to estimate the share that meets the threshold for at least basic overall digital skills. Our extract covers six age groups, all 27 member states and the EU aggregate. For a country comparison, we hold the year and age group fixed and subtract the two percentages before rounding. That’s why subtracting two printed chart labels can give you a slightly different result.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="what-the-estimates-can-tell-us" class="slide level2 center">
+<h2>What the estimates can tell us</h2>
+<div class="cards">
+  <div class="card"><h3>Measurement</h3><p>The indicator is derived from reported digital activities. A practical skills test would measure performance directly.</p></div>
+  <div class="card"><h3>Population</h3><p>The comparison covers ages 16–74. Findings about ages 65–74 have that age band as their denominator.</p></div>
+  <div class="card"><h3>Interpretation</h3><p>Each year is a survey snapshot. The gaps are descriptive. Significance and causes require further analysis.</p></div>
+</div>
+<aside class="notes">
+<p>Kay-Lee: I’d keep three limits in mind. First, the indicator comes from reported digital activities. Second, the oldest age band we can describe here is 65–74. Third, these comparisons describe group-level estimates in separate surveys. We cannot use them to follow individuals as they age, and we did not test significance or causal explanations. The conclusion we can defend is specific: the ordering reverses across the two age groups and appears in each of the three years shown.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': false,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: true,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'none',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 6.5e-2,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp("https:\/\/nokwanelepretty\.github\.io\/DataStory_DigitalSkills\/");
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+              if (!link.classList.contains('no-external-icon')) {
+              }
+            }
+          }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
